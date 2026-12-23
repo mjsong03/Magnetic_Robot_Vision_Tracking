@@ -636,7 +636,8 @@ $$
 자기 로봇의 이동 및 회전에 따른 위치와 방향각의 변화를 프레임별로 추적하고 영상 위에 시각화하였습니다.
 
 
-https://github.com/user-attachments/assets/bdd9fa07-2ce3-47a7-bba4-90f941a09801
+https://github.com/user-attachments/assets/12313e18-3bf8-4023-8c1a-8ac67d0e0743
+
 
 
 ### 10.3 Trajectory Comparison
@@ -671,8 +672,6 @@ MATLAB 기반 영상 위치 추정 결과와 ROS 2 기반 자기 센서 위치 �
 | `trainYOLO.m` | Tiny YOLOv4 학습 |
 | `test.m` | 객체 검출 테스트 |
 | `april.m` | 위치 및 방향각 추정 |
-
-본 저장소에는 직접 구현한 MATLAB 기반 영상 처리 및 상태 추정 코드를 포함하고 있습니다.
 
 ---
 
