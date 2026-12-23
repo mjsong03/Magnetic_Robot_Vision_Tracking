@@ -16,7 +16,7 @@ trainedDetector = modelData.trainedDetector;
 
 %% 입력 영상
 
-video = VideoReader( "data/IMG_9957.MOV");
+video = VideoReader( "magnet_tracking_input.MOV");
 
 %% AprilTag 배치와 평면 좌표계
 
