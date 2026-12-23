@@ -295,11 +295,18 @@ Rmat = Rz * Ry * Rx;
 | Annotation Format | YOLO TXT |
 | Label Generation | Automatic |
 
-<img width="512" height="512" alt="magnet_0372" src="https://github.com/user-attachments/assets/4b6682aa-2b30-4d95-9368-9e547cfba7e6" />
+### Synthetic Dataset Samples
 
-<img width="512" height="512" alt="magnet_0359" src="https://github.com/user-attachments/assets/ca3653ad-5262-491d-94ae-af86f4222d95" />
+<p align="center">
+  <img src="magnet_0359.webp" width="32%" />
+  <img src="magnet_0375.webp" width="32%" />
+  <img src="magnet_0356.webp" width="32%" />
+</p>
 
-<img width="512" height="512" alt="magnet_0356" src="https://github.com/user-attachments/assets/6078e4e8-ce1f-4792-8e7e-2da4ac555b63" />
+<p align="center">
+  <em>Examples of synthetic training images generated with
+  different positions, orientations, scales, and backgrounds.</em>
+</p>
 
 ### 6.2 Background Generation
 
