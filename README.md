@@ -657,6 +657,14 @@ MATLAB 기반 영상 위치 추정 결과와 ROS 2 기반 자기 센서 위치 �
 | Method | YOLO + Image Processing | Magnetic Dipole Model |
 | Calibration | AprilTag | Magnetic Field Model |
 
+<p align="center">
+  <img src="vision_trajectory.png" width="48%">
+  <img src="ros_trajectory.png" width="48%">
+</p>
+
+<p align="center">
+  <em>Left: Vision-based localization | Right: ROS 2-based magnetic localization</em>
+</p>
 ---
 
 ## 11. Repository Structure
