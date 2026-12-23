@@ -658,8 +658,8 @@ MATLAB 기반 영상 위치 추정 결과와 ROS 2 기반 자기 센서 위치 �
 | Calibration | AprilTag | Magnetic Field Model |
 
 <p align="center">
-  <img src="vision_trajectory.png" width="48%">
-  <img src="ros_trajectory.png" width="48%">
+  <img src="https://github.com/user-attachments/assets/5e4c762f-7924-4d03-b0a1-1ff6dd80b7ba" width="48%">
+  <img src="https://github.com/user-attachments/assets/ddcdb312-09b3-4abc-bc78-aeb6f6875e44" width="48%">
 </p>
 
 <p align="center">
