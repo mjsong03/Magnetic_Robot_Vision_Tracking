@@ -2,6 +2,8 @@
 
 > Position and Orientation Estimation of a Magnetic Robot Using a Single Camera
 
+<img width="1440" height="1004" alt="image" src="https://github.com/user-attachments/assets/8e7f8274-b4d4-4f9d-8c72-b79ddb455157" />
+
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2025a-orange)
 ![ROS2](https://img.shields.io/badge/ROS2-Humble-22314E)
 ![YOLO](https://img.shields.io/badge/Detection-Tiny%20YOLOv4-blue)
@@ -457,19 +459,7 @@ N극과 S극에 대해서도 각각 중심점을 계산하여 방향각 추정�
 네 개의 AprilTag 중심점과 실제 평면상의 대응점을 이용하여 Homography 행렬을 계산하였습니다.
 
 $$
-s
-\begin{bmatrix}
-X\\
-Y\\
-1
-\end{bmatrix}
-=
-H
-\begin{bmatrix}
-u\\
-v\\
-1
-\end{bmatrix}
+s\begin{bmatrix} X \\ Y \\ 1 \end{bmatrix} = H\begin{bmatrix} u \\ v \\ 1 \end{bmatrix}
 $$
 
 - $(u,v)$ — Image coordinates
@@ -500,12 +490,7 @@ $$
 $$
 
 $$
-\theta =
-\operatorname{mod}
-\left(
-\operatorname{atan2}(\Delta Y,\Delta X)
-\frac{180}{\pi},360
-\right)
+\theta = \mathrm{mod}\left(\mathrm{atan2}(\Delta Y,\Delta X)\frac{180}{\pi},360\right)
 $$
 
 ```matlab
