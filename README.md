@@ -201,10 +201,16 @@ $$
 - [MagnetModel.m](MagnetModel.m)
 - [vision.m](vision.m)
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/b9eeeb90-c881-41bd-bbd7-cd8ac000c573" width="400" height="400">
-  <img src="https://github.com/user-attachments/assets/f65d04b7-2d50-48e3-9bca-3fec2e49f3e3" width="400" height="400">
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b9eeeb90-c881-41bd-bbd7-cd8ac000c573" width="380" height="380">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/f65d04b7-2d50-48e3-9bca-3fec2e49f3e3" width="380" height="380">
+    </td>
+  </tr>
+</table>
 
 ### 5.2 Three-Dimensional Rotation
 
