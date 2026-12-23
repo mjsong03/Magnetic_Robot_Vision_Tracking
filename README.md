@@ -198,8 +198,8 @@ $$
 
 **Source Code**
 
-- [MagnetModel.m](MagnetModel.m)
-- [vision.m](vision.m)
+- [MagnetModel.m](code/MagnetModel.m)
+- [vision.m](code/vision.m)
 
 <table align="center">
   <tr>
@@ -271,7 +271,7 @@ Rmat = Rz * Ry * Rx;
 
 **Source Code**
 
-- [MagnetRotation.m](MagnetRotation.m)
+- [MagnetModel.m](code/MagnetModel.m)
 
 ---
 
@@ -304,14 +304,13 @@ Rmat = Rz * Ry * Rx;
 ### Synthetic Dataset Samples
 
 <p align="center">
-  <img src="magnet_0359.png" width="32%" />
-  <img src="magnet_0372.png" width="32%" />
-  <img src="magnet_0356.png" width="32%" />
+  <img src="assets/magnet_0359.png" width="32%">
+  <img src="assets/magnet_0372.png" width="32%">
+  <img src="assets/magnet_0356.png" width="32%">
 </p>
 
 <p align="center">
-  <em>Examples of synthetic training images generated with
-  different positions, orientations, scales, and backgrounds.</em>
+  <em>Synthetic training images generated from the 3D magnet model.</em>
 </p>
 
 ### 6.2 Background Generation
@@ -360,9 +359,9 @@ MATLAB에서 마우스를 이용하여 자석 영역을 지정하고 합성 데�
 
 **Source Code**
 
-- [generateData.m](generateData.m)
-- [generateProceduralBackground.m](generateProceduralBackground.m)
-- [makebox.m](makebox.m)
+- [generateData.m](code/generateData.m)
+- [generateProceduralBackground.m](code/generateProceduralBackground.m)
+- [makebox.m](code/makebox.m)
 
 ---
 
@@ -408,8 +407,8 @@ MATLAB에서 마우스를 이용하여 자석 영역을 지정하고 합성 데�
 
 **Source Code**
 
-- [trainYOLO.m](trainYOLO.m)
-- [test.m](test.m)
+- [trainYOLO.m](code/trainYOLO.m)
+- [test.m](code/test.m)
 
 ---
 
@@ -539,7 +538,7 @@ angleDeg = mod(atan2d(dyWorld, dxWorld), 360);
 
 **Source Code**
 
-- [april.m](april.m)
+- [april.m](code/april.m)
 
 ---
 
