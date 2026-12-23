@@ -298,9 +298,9 @@ Rmat = Rz * Ry * Rx;
 ### Synthetic Dataset Samples
 
 <p align="center">
-  <img src="magnet_0359.webp" width="32%" />
-  <img src="magnet_0375.webp" width="32%" />
-  <img src="magnet_0356.webp" width="32%" />
+  <img src="magnet_0359.png" width="32%" />
+  <img src="magnet_0375.png" width="32%" />
+  <img src="magnet_0356.png" width="32%" />
 </p>
 
 <p align="center">
